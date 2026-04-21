@@ -3,7 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Compra Confirmada — Engrene seu Marketing</title>
+  <title>Compra Confirmada — Suellen Warmling</title>
+  <meta name="description" content="Sua compra foi confirmada! Acesse agora sua área de aluno e entre no grupo exclusivo." />
+  <meta property="og:title" content="🎉 Compra Confirmada — Suellen Warmling" />
+  <meta property="og:description" content="Seu acesso está pronto. Bem-vinda!" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#2D1A0E" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎉</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -501,12 +507,26 @@
       font-size: 24px;
       font-style: italic;
       font-weight: 400;
-      color: rgba(255,255,255,0.4);
+      color: rgba(255,255,255,0.72);
       letter-spacing: 0.01em;
     }
 
+    .footer__sig a {
+      color: inherit;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+
+    .footer__sig a:hover {
+      opacity: 0.8;
+    }
+
     .footer__sig span {
-      color: rgba(252,76,4,0.7);
+      color: var(--orange);
+    }
+
+    .btn--white {
+      display: none; /* unused — preservado para fallback */
     }
 
     /* ── ANIMATIONS ── */
@@ -621,11 +641,11 @@
       </div>
 
       <!-- Group Card -->
-      <div class="group-card" role="region" aria-label="Grupo de alunos">
+      <div class="group-card" role="region" aria-labelledby="group-card-title">
 
         <span class="group-card__badge">Exclusivo para alunas</span>
 
-        <h2 class="group-card__title">
+        <h2 id="group-card-title" class="group-card__title">
           Não perca<br/><em>nenhum aviso</em>
         </h2>
         <p class="group-card__desc">
@@ -649,7 +669,7 @@
 
       <!-- Footer -->
       <footer class="footer">
-        <p class="footer__sig">Suellen <span>Warmling</span></p>
+        <p class="footer__sig"><a href="https://suellenwarmling.com.br" target="_blank" rel="noopener noreferrer">Suellen <span>Warmling</span></a></p>
       </footer>
 
     </div>
